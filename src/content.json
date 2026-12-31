@@ -1,0 +1,120 @@
+{
+  "brand": "Celebration Cake Bakery",
+  "tagline": "Custom cakes for your occasion, ordered online with care.",
+  "theme": "rose",
+  "notice": "",
+  "hero": {
+    "title": "A cake made for your moment",
+    "text": "Explore celebration cakes and dietary-friendly options, then build an order around your occasion. Send your details online and our team will handle the rest of the conversation.",
+    "cta": "Order your cake"
+  },
+  "highlights": [
+    {
+      "icon": "🎂",
+      "title": "Made around your occasion",
+      "text": "Choose a cake that suits birthdays, weddings, anniversaries and other meaningful gatherings."
+    },
+    {
+      "icon": "🌿",
+      "title": "Dietary-friendly options",
+      "text": "Browse cakes designed with different dietary preferences in mind and share any important details with your order."
+    },
+    {
+      "icon": "🛒",
+      "title": "Simple online ordering",
+      "text": "Add your chosen cakes to your cart and send your name, phone number, address and optional email in one place."
+    }
+  ],
+  "services": [
+    {
+      "icon": "🎂",
+      "title": "Celebration cakes",
+      "text": "Cakes for birthdays, anniversaries, graduations and other reasons to gather."
+    },
+    {
+      "icon": "💍",
+      "title": "Wedding cakes",
+      "text": "Occasion-led designs for couples planning an intimate celebration or a larger reception."
+    },
+    {
+      "icon": "🌿",
+      "title": "Dietary-friendly cakes",
+      "text": "A considered selection for customers with specific dietary preferences."
+    },
+    {
+      "icon": "✍️",
+      "title": "Personal messages",
+      "text": "Add a custom message when ordering so your cake carries a personal touch."
+    },
+    {
+      "icon": "🎉",
+      "title": "Party cakes",
+      "text": "Festive styles and flavours suited to shared tables, family parties and group celebrations."
+    },
+    {
+      "icon": "💬",
+      "title": "Cake enquiries",
+      "text": "Send a message if you would like to discuss an idea before placing an order."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Browse and personalise",
+      "text": "Explore the cake selection and choose the flavours, sizes and details that suit your occasion."
+    },
+    {
+      "title": "Build your cart",
+      "text": "Add your chosen cakes to the cart and review your selection before sending."
+    },
+    {
+      "title": "Send your order",
+      "text": "Provide your name, phone number, address and optional email, or send us a message instead."
+    }
+  ],
+  "about": {
+    "title": "Warm baking, clear ordering",
+    "paragraphs": [
+      "We focus on celebration cakes that feel personal, with thoughtful options for different tastes and dietary needs. Our online process is designed to be straightforward from browsing to sending your order.",
+      "We know a cake often marks an important moment. That is why we keep descriptions clear, welcome questions and approach every order with care."
+    ],
+    "values": [
+      {
+        "icon": "💗",
+        "title": "Personal by design",
+        "text": "We treat each celebration as distinct and value the details that make it meaningful."
+      },
+      {
+        "icon": "🌿",
+        "title": "Thoughtful choices",
+        "text": "We offer dietary-friendly options and clear cake descriptions to help you choose."
+      },
+      {
+        "icon": "🤝",
+        "title": "Honest communication",
+        "text": "We explain what you can do online and welcome direct messages when you need to talk through an idea."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "How do I place an order?",
+      "a": "Add your chosen products to the cart, then submit your name, phone number, address and optional email. You can also send a message if you would prefer to ask a question first."
+    },
+    {
+      "q": "Can I request a custom message or decoration?",
+      "a": "You can include a custom message and note decoration add-ons when selecting your cake. Send us a message if you would like to discuss your idea before ordering."
+    },
+    {
+      "q": "Do you offer dietary-friendly cakes?",
+      "a": "Yes, our range includes dietary-friendly options. Check the cake description and share any relevant dietary requirements with your order."
+    },
+    {
+      "q": "Can I pay for or change my order online?",
+      "a": "No. Orders are submitted online for follow-up, and payment, changes or cancellations are not handled through the website."
+    }
+  ],
+  "contact": {
+    "title": "Let’s talk cakes",
+    "text": "Send your order details or a message and tell us what you have in mind for your celebration."
+  }
+}
